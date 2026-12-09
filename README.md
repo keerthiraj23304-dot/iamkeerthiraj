@@ -103,6 +103,24 @@ Project(
 
 Everything in `assets/images/` is bundled automatically.
 
+## App logo & icons
+
+The **KA monogram** logo is vector artwork in `assets/branding/`:
+
+| File | Used for |
+| --- | --- |
+| `logo.svg` / `.png` | Rounded icon: web favicon, Android (legacy), Windows, macOS |
+| `logo_full.svg` / `.png` | Full-bleed square: iOS and maskable web icons |
+| `logo_foreground` + `logo_background` | Android adaptive icon layers |
+
+To regenerate the icons for every platform after you change the PNGs:
+
+```bash
+dart run flutter_launcher_icons
+```
+
+The settings are in the `flutter_launcher_icons:` section of `pubspec.yaml`.
+
 ## CI/CD
 
 | Workflow | Trigger | What it does |

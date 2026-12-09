@@ -4,6 +4,12 @@ updates:
     directory: /
     schedule:
       interval: weekly
+    ignore:
+      # google_fonts 9+ requires Flutter >= 3.47; this project is pinned to
+      # Flutter 3.44.5 (see .github/workflows). Remove this rule after
+      # upgrading Flutter locally and in the workflows.
+      - dependency-name: google_fonts
+        update-types: ["version-update:semver-major"]
   - package-ecosystem: github-actions
     directory: /
     schedule:
